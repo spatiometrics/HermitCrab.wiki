@@ -2,11 +2,12 @@ Hermit Crab for Grasshopper is an open-source toolkit for Grasshopper that analy
 
 Hermit Crab is a work in progress -- we hope to hear from you with suggestions for improvement!
 
+# Getting Started
 ***
 
-# Installing Hermit Crab for Grasshopper
-
-Get started by downloading the latest version ([email us](emailto:jim@spatiometrics.com) for beta access!). Save the file in your components special folder.
-
+# Installing
 ***
+
+Get started by downloading the latest version (email us for beta access!). Save the file in your components special folder.
+
 
