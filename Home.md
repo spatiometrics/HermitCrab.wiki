@@ -3,11 +3,9 @@ Hermit Crab for Grasshopper is an open-source toolkit for Grasshopper that analy
 Hermit Crab is a work in progress -- we hope to hear from you with suggestions for improvement!
 
 # Getting Started
-***
+Hermit Crab for Grasshopper is currently compatible with Grasshopper for Rhino 6 (Windows/PC). 
 
 # Installing
-***
-
 Get started by downloading the latest version (email us for beta access!). Save the file in your components special folder.
 
 
