@@ -5,7 +5,18 @@ Hermit Crab is a work in progress -- we hope to hear from you with suggestions f
 # Getting Started
 Hermit Crab for Grasshopper is currently compatible with Grasshopper for Rhino 6 (Windows/PC). 
 
-# Installing
+## Installing
 Get started by downloading the latest version (email us for beta access!). Save the file in your components special folder.
 
+# Components
 
+## Circulation Finder
+Given a surface indicating walkable area, draws potential circulation paths by finding medial lines. 
+
+### Inputs
+* `AS` **Analysis Surface**: A single planar surface indicating the area in which a person can walk. Holes should be cut out for any barriers such as furniture or walls.
+* `L` **Voronoi Segment Length** (Optional): The distance between sample points along the edge of the surface used to generate the voronoi and medial axis. Defaults to 1. Lower values will result in more accurate medial lines, but will increase computation time.
+
+### Outputs
+* `ML` **Medial Lines**: The resulting medial line segments, corresponding to the simulated circulation paths.
+* `V` **Voronoi**: The resulting voronoi cells.
