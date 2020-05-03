@@ -11,7 +11,7 @@ Get started by downloading the latest version (email us for beta access!). Save 
 # Components
 
 ## Circulation Finder
-Given a surface indicating walkable area, draws potential circulation paths by finding medial lines. 
+Generates potential circulation paths for a surface indicating the walkable area in a plan.
 
 ### Inputs
 * `AS` **Analysis Surface**: A single planar surface indicating the area in which a person can walk. Holes should be cut out for any barriers such as furniture or walls.
@@ -20,3 +20,20 @@ Given a surface indicating walkable area, draws potential circulation paths by f
 ### Outputs
 * `ML` **Medial Lines**: The resulting medial line segments, corresponding to the simulated circulation paths.
 * `V` **Voronoi**: The resulting voronoi cells.
+
+## Circulation Finder
+Calculates the clearance width of a circulation segment. 
+
+### Inputs
+* `AS` [Analysis Surface](###Analysis-Surface)
+* `CS` **Circulation Segment**
+* `D` **Threshold Distance**
+
+### Outputs
+* `TS` **Test Segments**: Updated test segments
+* `W` **Clearance Width**: The width of the passable area at the midpoint of the test segment
+* `CS` **Clearance Segments**: A segment representing the passable width
+
+# Definitions
+
+### Analysis Surface
