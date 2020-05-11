@@ -6,16 +6,17 @@ Hermit Crab is a work in progress -- we hope to hear from you with suggestions f
 Hermit Crab for Grasshopper is currently compatible with Grasshopper for Rhino 6 (Windows/PC). 
 
 ## Installing
-Get started by downloading the latest version (email us for beta access!). Save the file in your components special folder.
+Get started by downloading the latest version (email us for beta access!). Save the files in your components special folder.
 
 # Components
 
-## Circulation Finder
+## Circulation
 Generates potential circulation paths for a surface indicating the walkable area in a plan.
 
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
 * `L` [**Voronoi Segment Length**](#Voronoi-Segment-Length) (Optional, defaults to 1)
+* `T` [**Tolerance**](#Voronoi-Threshold) (Optional, defaults to 0.005)
 
 ### Outputs
 * `ML` **Medial Lines**: The resulting medial line segments, corresponding to the simulated circulation paths.
@@ -26,18 +27,51 @@ Calculates the clearance width of a circulation segment.
 
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
-* `CS` **Circulation Segment**
-* `D` **Threshold Distance**
+* `CS` [**Circulation Segments**](#Circulation-Segments)
 
 ### Outputs
 * `TS` **Test Segments**: Updated test segments
 * `W` **Clearance Width**: The width of the passable area at the midpoint of the test segment
 * `CS` **Clearance Segments**: A segment representing the passable width
 
+## Aggregate Score
+
+### Inputs
+* `AS` [**Analysis Surface**](#Analysis-Surface)
+* `TS` [**Test Segments**](#Test-Segments)
+* `W` [**Clearance Widths**](#Clearance-Widths)
+* `Th` [**Threshold Distance**](#Threshold-Distance) (Optional, defaults to 10)
+* `TP` [**Test Points**](#Test-Points)
+* `N` [**Number of Closest Points**](#Number-of-Closest-Points)
+
+### Outputs
+8 `S` **Score**: The number of the N nearest segments that have a narrower width than the threshold distance. 
+
 # Definitions
 
 ### Analysis Surface
 A single planar surface indicating the area in which a person can walk. Holes should be cut out for any barriers such as furniture or walls.
 
+### Circulation Segments
+A list of segments to calculate the clearances at. One sample is taken at the midpoint of every circulation segment, so you may want to divide longer segments into a set of short segments.
+
+### Clearance Widths
+The width of the passable area at the midpoint of the test segment (Use W, the output of the `Clearance` Component).
+
+### Number of Closest Points
+The number of closest points to use to calculate a score.
+
+### Test Points
+The analysis points for which scores should be generated.
+
+### Test Segments
+The circulation segments used in the analysis (Use TS, the output of the `Clearance` Component).
+
+### Threshold Distance
+The threshold distance to check for. 
+
 ### Voronoi Segment Length
 The distance between sample points along the edge of the surface used to generate the voronoi and medial axis. Lower values will result in more accurate medial lines, but will increase computation time.
+
+### Voronoi Threshold
+The threshold for cleaning medial lines. 
