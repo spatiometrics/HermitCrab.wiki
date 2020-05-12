@@ -1,3 +1,5 @@
+<img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/hermitcrab-01.png" width="150">
+
 Hermit Crab for Grasshopper is an open-source toolkit for Grasshopper that analyzes floorplans to find zones that aren’t conducive to social distancing -- areas like aisles or workstations where there isn’t enough room for two people to pass while maintaining the CDC-recommended six feet apart. It highlights these areas so that designers and owners can help mitigate risks by adjusting furniture or controlling traffic patterns. 
 
 Hermit Crab is a work in progress -- we hope to hear from you with suggestions for improvement!
@@ -8,10 +10,16 @@ Hermit Crab for Grasshopper is currently compatible with Grasshopper for Rhino 6
 ## Installing
 Get started by downloading the latest version (email us for beta access!). Save the files in your components special folder.
 
+## Tutorial
+
+<img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/Tutorial%20200422.png">
+
 # Components
 
 ## Circulation
 Generates potential circulation paths for a surface indicating the walkable area in a plan.
+
+<img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/hermit_circulation_200512.png" width="150">
 
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
@@ -25,6 +33,8 @@ Generates potential circulation paths for a surface indicating the walkable area
 ## Clearance
 Calculates the clearance width of a circulation segment. 
 
+<img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/hermit_clearance_200512.png" width="150">
+
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
 * `CS` [**Circulation Segments**](#Circulation-Segments)
@@ -35,6 +45,8 @@ Calculates the clearance width of a circulation segment.
 * `CS` **Clearance Segments**: A segment representing the passable width
 
 ## Aggregate Score
+
+<img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/hermit_score_200512.png" width="150">
 
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
