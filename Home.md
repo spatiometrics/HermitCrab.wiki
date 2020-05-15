@@ -16,6 +16,8 @@ Get started by downloading the latest version (email us for beta access!). Save 
 
 Hermit Crab works by 1) generating circulation paths, 2) calculating clearance widths along the path, and then 3) tabulating a score for each analysis point by summing the number of nearby paths that are too narrow.
 
+Sample files are provided with the components. Step-by-step instructions coming soon.
+
 # Components
 
 ## Circulation
