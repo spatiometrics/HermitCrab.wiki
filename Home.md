@@ -14,6 +14,8 @@ Get started by downloading the latest version (email us for beta access!). Save 
 
 <img src="https://github.com/spatiometrics/HermitCrab/blob/master/tutorial/Tutorial%20200422.png">
 
+Hermit Crab works by 1) generating circulation paths, 2) calculating clearance widths along the path, and then 3) tabulating a score for each analysis point by summing the number of nearby paths that are too narrow.
+
 # Components
 
 ## Circulation
@@ -37,7 +39,7 @@ Calculates the clearance width of a circulation segment.
 
 ### Inputs
 * `AS` [**Analysis Surface**](#Analysis-Surface)
-* `CS` [**Circulation Segments**](#Circulation-Segments)
+* `CL` [**Circulation Lines**](#Circulation-Lines)
 
 ### Outputs
 * `TS` **Test Segments**: Updated test segments
@@ -57,15 +59,18 @@ Calculates the clearance width of a circulation segment.
 * `N` [**Number of Closest Points**](#Number-of-Closest-Points)
 
 ### Outputs
-8 `S` **Score**: The number of the N nearest segments that have a narrower width than the threshold distance. 
+* `S` **Score**: The number of the N nearest segments that have a narrower width than the threshold distance. 
 
 # Definitions
 
 ### Analysis Surface
 A single planar surface indicating the area in which a person can walk. Holes should be cut out for any barriers such as furniture or walls.
 
+### Circulation Lines
+See [**Circulation Segments**](#Circulation-Segments)
+
 ### Circulation Segments
-A list of segments to calculate the clearances at. One sample is taken at the midpoint of every circulation segment, so you may want to divide longer segments into a set of short segments.
+A list of segments to calculate the clearances at. One sample is taken at the midpoint of every circulation segment, so you may want to divide longer segments into a set of short segments. _Note that this input does not need to come directly from the circulation component -- you can draw your own segments in Rhino._
 
 ### Clearance Widths
 The width of the passable area at the midpoint of the test segment (Use W, the output of the `Clearance` Component).
